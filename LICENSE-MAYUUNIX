@@ -1,0 +1,49 @@
+MAYUUNIX OPEN LICENCE
+Version 1.0, September 2026
+
+Copyright (c) 2026 Mayuuej
+
+PREAMBLE
+
+The MayuuniX Open Licence is built on a simple belief: 
+technology should empower, not exploit.
+
+TERMS AND CONDITIONS
+
+1. DEFINITIONS
+   "Software" means the source code, binaries, documentation,
+   and any associated materials provided under this licence.
+   "Big Tech" means any commercial entity with annual revenue 
+   exceeding USD 10 billion.
+   "Telemetry" means any automated collection of user data,
+   usage statistics, system information, or behavioural metrics.
+
+2. GRANT OF RIGHTS
+   Permission is hereby granted, free of charge, to any person
+   obtaining a copy of this Software, to use, copy, modify,
+   merge, publish, distribute, sublicense, and/or sell copies
+   of the Software, subject to the conditions set forth below.
+
+3. CONDITIONS — THE MAYUUNIX PLEDGE
+   a) OPEN SOURCE PRESERVATION
+      All Derivative Works must be distributed under the exact
+      same terms as this MayuuniX Open Licence.
+   b) NO DATA HARVESTING OR TELEMETRY
+      The Software shall NOT contain any telemetry, user tracking,
+      analytics, or automated data collection.
+   c) NO MILITARY USE
+      The Software shall NOT be used for any military, surveillance,
+      or weapons-related purpose.
+   d) NO BIG TECH EXPLOITATION
+      The Software shall NOT be used, integrated, or distributed by
+      any Big Tech entity.
+   e) ATTRIBUTION
+      All copies must retain this licence text and copyright notice.
+
+4. DISCLAIMER OF WARRANTY
+   THIS SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.
+
+5. GOVERNING LAW
+   This licence shall be governed by the laws of South Africa.
+
+END OF TERMS AND CONDITIONS

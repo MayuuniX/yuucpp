@@ -1,0 +1,54 @@
+YUUCPP - PURPOSE
+================
+
+Yuucpp is the MayuuniX ggml build.
+
+It takes the ggml tensor library (the floor under every local AI
+runtime today) and compiles it directly to assembly, assembles it,
+and archives it — with no cmake, no git, no internet, no framework.
+
+The result is a small, portable, self-contained static library that
+any MayuuniX app can link against for local machine-learning math.
+
+Design rules
+------------
+1. Offline. No download. No git. Source already on disk.
+2. Assembly-first. Every .c/.cpp compiles to .s, then .o, then .a.
+3. CPU-only by default. No GPU, no CUDA, no Metal, no Vulkan.
+4. Runs on the floor machine (i3-380M, no AVX) via GGML_CPU_GENERIC.
+5. One library. One demo binary. No daemon. No service.
+6. No telemetry. No phone-home. No account.
+7. Licence: MayuuniX Open Licence v1.0.
+
+What Yuucpp is
+--------------
+- The ggml tensor library, built from source with the local toolchain
+- A static archive (libyuucpp.a) linkable into any C/C++ app
+- A reference build (yuucpp-demo) that proves matmul works on this machine
+- The AI floor for the MayuuniX personal layer
+
+What Yuucpp is not
+------------------
+- Not llama.cpp. No model runner, no tokenizer, no sampler.
+- Not a chatbot. No chat UI, no sessions.
+- Not a wrapper. It IS the library, not a call into one.
+- Not cloud. No account. No telemetry. No network.
+
+The build in one line
+---------------------
+    source .c/.cpp -> gcc -S -> as -> ar -> libyuucpp.a
+
+No cmake. No ninja. No meson. Just cc, as, ar.
+
+Related
+-------
+Yuucpu   - MayuuniX CPU controller (unrelated name, one P)
+YuuFan   - MayuuniX thermal controller
+YuuDB    - MayuuniX source pool
+Part of the MayuuniX AI foundation.
+
+Contact
+-------
+Mayuuej (Mayuu)
+mayuujay@gmail.com
++27 78 595 4277
