@@ -34,7 +34,7 @@ https://mayuujay.codeberg.page/mayuunix/
 
 ## Creator and maintainer
 
-**Mayuu — Fidelis Chikwata** is the creator and maintainer of MayuuniX.
+**Mayuu — Fidelis Chikwata** is the creator and maintainer of MayuuniX. Mayuu is his nickname. The name MayuuniX comes from his love of Unix and Linux.
 
 He is a C programmer focused on Unix-style software and close-to-hardware engineering, building practical applications for Africa and resource-constrained computers. The MayuuniX approach is to build software by purpose: do one thing at a time, do it properly, and document what the software actually does.
 
